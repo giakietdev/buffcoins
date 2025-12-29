@@ -21,7 +21,7 @@ cách sử dụng scr này?
 
 + lưu ý số luồng tương ứng với số api key nên nếu để nhiều luồng hãy mua nhiều api key
 
-và thế là hết, mình là trương quang thắng có thể gọi là hoàng gia kiệt, 
+và thế là hết
 
 
 
